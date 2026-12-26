@@ -1,0 +1,14 @@
+.. meta::7183d202cd6aadc67b563a57cad4b95abac089554fd4a6442a0a41d1847571db37f8b5b2d0cf79c8187f914a87ee0754842e0f7a6dd499c232da6e6c57678711
+
+:orphan:
+
+.. title:: OPoly: opoly::zeros&lt; INT, REAL &gt; Class Template Reference
+
+zeros&lt; INT, REAL &gt; Class Template Reference
+=================================================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1zeros.html

@@ -1,0 +1,14 @@
+.. meta::6fa3d7de7c191dd87e6768f1fcb78b9ef478c7ef2968cd257e1198e3ceeee3a638e8f49de3cf7d4a5b50a8e29147bf746a83d8401a86278d1b5fb7e18035bfb2
+
+:orphan:
+
+.. title:: OPoly: toolbox/src/opoly.hh Source File
+
+toolbox/src/opoly.hh Source File
+================================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: opoly_8hh_source.html

@@ -1,0 +1,14 @@
+.. meta::bd88641e418ea560e6b0222216e49c94f609146ef1684e7632f157dcf8704eb43f84b5fd399b2869b5d6154e420d56042bd79e6c7e8c8c1cc862a99e643f46ab
+
+:orphan:
+
+.. title:: OPoly: Member List
+
+Member List
+===========
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1_jacobi-members.html

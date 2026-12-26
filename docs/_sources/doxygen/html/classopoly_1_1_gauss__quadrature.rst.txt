@@ -1,0 +1,14 @@
+.. meta::0f4fc833432a158e428557ac8f40c8c0cd66ed7c545750b436aa1ca76d44aa3f7286f725ef7da5b137204741270c3030761345a411fa2382967333df737f2eec
+
+:orphan:
+
+.. title:: OPoly: opoly::Gauss_quadrature&lt; INT, REAL &gt; Class Template Reference
+
+Gauss\_quadrature&lt; INT, REAL &gt; Class Template Reference
+=============================================================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1_gauss__quadrature.html

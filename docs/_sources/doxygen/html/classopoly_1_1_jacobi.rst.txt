@@ -1,0 +1,14 @@
+.. meta::52142bc4427cb33921d524a0768ee49198b0576a7649d98dcf0bf0c666a9c02c20fcbee701e69458e12c6d5b6c5e4f1ff12c8082f39bacbc23ac27900af66d10
+
+:orphan:
+
+.. title:: OPoly: opoly::Jacobi&lt; INT, REAL &gt; Class Template Reference
+
+Jacobi&lt; INT, REAL &gt; Class Template Reference
+==================================================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1_jacobi.html

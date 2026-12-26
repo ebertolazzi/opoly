@@ -1,0 +1,22 @@
+.. meta::9a92351d25ab71e5ec5567650888cf120292834727f86a559c6744d962c9e504cf706ed7b313ae6c3688f1e1ce0fa3cabec352c54906d359b47c70cac2895a68
+
+:orphan:
+
+.. title:: OPoly: OPoly C++ library
+
+OPoly
+=====
+
+.. toctree::
+   :caption: Main Page
+   :maxdepth: 2
+   :hidden:
+
+   Classes <annotated_classes>
+   Files <files>
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: index.html

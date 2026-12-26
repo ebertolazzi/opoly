@@ -1,0 +1,14 @@
+.. meta::5afc7160ef27a6d0869e165d1f3c1f8caa47236a64cb57a513f7bf71010764b7c7cdd1bbaa340c2eb047214f6019a07b5892c1f7cd9d337f9d3d6eccdc694c6e
+
+:orphan:
+
+.. title:: OPoly: opoly::Legendre&lt; INT, REAL &gt; Class Template Reference
+
+Legendre&lt; INT, REAL &gt; Class Template Reference
+====================================================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1_legendre.html

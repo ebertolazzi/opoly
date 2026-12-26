@@ -1,0 +1,14 @@
+.. meta::376d8c899c2e51fc1141fecb7ee645222fa5ded7d561c58315d4510c7244f8ebaa146a9677d7a627abbba7ff07d544a64413f97540f24973f3d917d1e660f8de
+
+:orphan:
+
+.. title:: OPoly: Member List
+
+Member List
+===========
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1_laguerre-members.html

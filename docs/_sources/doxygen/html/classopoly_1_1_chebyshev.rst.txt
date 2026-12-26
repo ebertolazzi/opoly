@@ -1,0 +1,14 @@
+.. meta::ee7d475a9c9de0079907ff298de429177b696006a5ef6ac4754b3798ef13ed624db17caa7eac027512977cfcdc5001da9318faac33372a6903023d6948ce3b11
+
+:orphan:
+
+.. title:: OPoly: opoly::Chebyshev&lt; INT, REAL &gt; Class Template Reference
+
+Chebyshev&lt; INT, REAL &gt; Class Template Reference
+=====================================================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1_chebyshev.html

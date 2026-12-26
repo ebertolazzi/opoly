@@ -1,0 +1,21 @@
+.. meta::dc9ff3547692eb2ef5d5c7d846459105afc0fb2628a85cb41c2162dcbc9d4fb8197366add9f88dc8ae7275f6aed7a6cfbc644c573d6959829f96d078b581d151
+
+:orphan:
+
+.. title:: OPoly: OPoly MATLAB toolbox
+
+OPoly
+=====
+
+.. toctree::
+   :caption: Main Page
+   :maxdepth: 2
+   :hidden:
+
+   Classes <annotated_classes>
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: index.html

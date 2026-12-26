@@ -1,0 +1,14 @@
+.. meta::be9a16d44c828fcd259652c5d1bc8edf63520140b088a646e3a4d957bf8a5d17bd4a3211542cf0282ba7ef8c138c54233ea0be56d490a3b8f8c79384b274808d
+
+:orphan:
+
+.. title:: OPoly: Class Members - Functions
+
+Class Members - Functions
+=========================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: functions_func.html

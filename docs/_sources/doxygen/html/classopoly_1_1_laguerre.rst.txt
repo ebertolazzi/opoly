@@ -1,0 +1,14 @@
+.. meta::abc47b06fab07a8a1c2043b60e5ec0317f8cc4daccf898ca098d908b8aed60bfd1f4920fc7ae2ed83799a21e614e092e7f69cce79732856a99f928eb700f2f60
+
+:orphan:
+
+.. title:: OPoly: opoly::Laguerre&lt; INT, REAL &gt; Class Template Reference
+
+Laguerre&lt; INT, REAL &gt; Class Template Reference
+====================================================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1_laguerre.html

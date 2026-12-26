@@ -1,0 +1,14 @@
+.. meta::c9e3813bd2895dadee700b4c6da1ecf824d81fc6076ff32cf0eb0bec9327e790627ea35d83af24d2933e88c9390541c135491041b5e114d5196a9737d1658d3c
+
+:orphan:
+
+.. title:: OPoly: Member List
+
+Member List
+===========
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1_legendre-members.html

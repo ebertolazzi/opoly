@@ -1,0 +1,14 @@
+.. meta::8b78fce0f7c1e62d96c2416dc15f233fbab2fccdb89e3cd541c300e1f020784a3107f7514e43317f5ff174ee5fc5a1746812c8639d5a5ec859941e3c6a32db94
+
+:orphan:
+
+.. title:: OPoly: opoly::zeros&lt; INT, REAL &gt;::interval_type Class Reference
+
+interval\_type Class Reference
+==============================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1zeros_1_1interval__type.html

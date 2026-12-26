@@ -1,0 +1,14 @@
+.. meta::d1c4fe7d05b7ee9963d91c5699b1a919993c49a9468ff9e9998a295134a302d38571450ab83b3f91f8d7c4a75dd816161db39cf04427ddd07f0629b53d8f0913
+
+:orphan:
+
+.. title:: OPoly: opoly::Hermite&lt; INT, REAL &gt; Class Template Reference
+
+Hermite&lt; INT, REAL &gt; Class Template Reference
+===================================================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1_hermite.html

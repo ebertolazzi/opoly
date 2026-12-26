@@ -1,0 +1,14 @@
+.. meta::91b9a34a42d7205d5983c02f0a41149ed7eb2e4fbb8f6cf4748ba90c836bbf7ad40877180c35b04862becbb19e9d5086982bc02e007bd72aebab68e02507f538
+
+:orphan:
+
+.. title:: OPoly: Member List
+
+Member List
+===========
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: classopoly_1_1_gauss__quadrature-members.html

@@ -13,3 +13,8 @@ OPoly.mltbx
 docs_build/sphinx/_doxygen
 docs_build/sphinx/api-cpp
 docs_build/sphinx/api-matlab
+bin/
+build/
+build-debug/
+lib/
+.DS_Store

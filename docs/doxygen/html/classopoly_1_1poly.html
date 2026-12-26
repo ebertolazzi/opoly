@@ -1,0 +1,872 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>OPoly: opoly::poly&amp;lt; INT, REAL &amp;gt; Class Template Reference &#8212; OPoly</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=fbac969d" />
+    <link rel="stylesheet" type="text/css" href="../../_static/doxygen-dark.css?v=2d6fea69" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="../../_static/documentation_options.js?v=292eb321"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=fc97db16"></script>
+    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'doxygen/html/classopoly_1_1poly';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="auto">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class=" navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/logo.png" class="logo__image only-light" alt="OPoly - home"/>
+    <img src="../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="OPoly - home"/>
+  
+  
+    <p class="title logo__title">OPoly</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class=" navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../usage.html">
+    Getting started
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../index_CPP.html">
+    C++ API
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../index_MATLAB.html">
+    MATLAB
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../author.html">
+    Author
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../LICENSE.html">
+    License
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ebertolazzi/opoly" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ebertolazzi/opoly/releases" title="Releases (MATLAB toolbox)" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-box-open fa-lg" aria-hidden="true"></i><span class="visually-hidden">Releases (MATLAB toolbox)</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../usage.html">
+    Getting started
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../index_CPP.html">
+    C++ API
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../index_MATLAB.html">
+    MATLAB
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../author.html">
+    Author
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../LICENSE.html">
+    License
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ebertolazzi/opoly" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ebertolazzi/opoly/releases" title="Releases (MATLAB toolbox)" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-box-open fa-lg" aria-hidden="true"></i><span class="visually-hidden">Releases (MATLAB toolbox)</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">OPoly: opoly::poly&amp;lt; INT, REAL &amp;gt; Class Template Reference</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="poly-lt-int-real-gt-class-template-reference">
+<h1>poly&amp;lt; INT, REAL &amp;gt; Class Template Reference<a class="headerlink" href="#poly-lt-int-real-gt-class-template-reference" title="Link to this heading">#</a></h1>
+<div class="doxygen-content docutils container">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>OPoly: opoly::poly&lt; INT, REAL &gt; Class Template Reference</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
+</script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">OPoly
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.18.0 -->
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": false,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><b>opoly</b></li><li class="navelem"><a href="classopoly_1_1poly.html">poly</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="classopoly_1_1poly-members.html">List of all members</a>  </div>
+  <div class="headertitle"><div class="title">opoly::poly&lt; INT, REAL &gt; Class Template Reference<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="opoly_8hh_source.html">/Users/enricobertolazzi/Ricerca/PINS/PINS-submodules/opoly/toolbox/src/opoly.hh</a>&gt;</code></p>
+<div class="dynheader">
+Inheritance diagram for opoly::poly&lt; INT, REAL &gt;:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="classopoly_1_1poly.png" usemap="#opoly_3A_3Apoly_3C_20INT_2C_20REAL_20_3E_map" alt=""/>
+  <map id="opoly_3A_3Apoly_3C_20INT_2C_20REAL_20_3E_map" name="opoly_3A_3Apoly_3C_20INT_2C_20REAL_20_3E_map">
+<area href="classopoly_1_1_chebyshev.html" alt="opoly::Chebyshev&lt; INT, REAL &gt;" shape="rect" coords="0,56,197,80"/>
+<area href="classopoly_1_1_hermite.html" alt="opoly::Hermite&lt; INT, REAL &gt;" shape="rect" coords="207,56,404,80"/>
+<area href="classopoly_1_1_jacobi.html" alt="opoly::Jacobi&lt; INT, REAL &gt;" shape="rect" coords="414,56,611,80"/>
+<area href="classopoly_1_1_laguerre.html" alt="opoly::Laguerre&lt; INT, REAL &gt;" shape="rect" coords="621,56,818,80"/>
+<area href="classopoly_1_1_legendre.html" alt="opoly::Legendre&lt; INT, REAL &gt;" shape="rect" coords="828,56,1025,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public Member Functions</h2></td></tr>
+<tr class="memitem:a9ed1eb05678662775f70d04912cb7b05" id="r_a9ed1eb05678662775f70d04912cb7b05"><td class="memItemLeft"><a id="a9ed1eb05678662775f70d04912cb7b05" name="a9ed1eb05678662775f70d04912cb7b05"></a>
+&#160;</td><td class="memItemRight"><b>OPOLY_TYPES</b> (INT, REAL)</td></tr>
+<tr class="memitem:ac668acdbc56b1ed6a0553b46977c94b8" id="r_ac668acdbc56b1ed6a0553b46977c94b8"><td class="memItemLeft"><a id="ac668acdbc56b1ed6a0553b46977c94b8" name="ac668acdbc56b1ed6a0553b46977c94b8"></a>
+virtual string&#160;</td><td class="memItemRight"><b>type</b> () const =0</td></tr>
+<tr class="memitem:a381b645e8af58ec1ba1c8e002547b5e0" id="r_a381b645e8af58ec1ba1c8e002547b5e0"><td class="memItemLeft">virtual real_type&#160;</td><td class="memItemRight"><a class="el" href="#a381b645e8af58ec1ba1c8e002547b5e0">operator()</a> (int_type n, const_reference x) const =0</td></tr>
+<tr class="memitem:a4804ac54787b5b0f126f418c5342f87a" id="r_a4804ac54787b5b0f126f418c5342f87a"><td class="memItemLeft">virtual int_type&#160;</td><td class="memItemRight"><a class="el" href="#a4804ac54787b5b0f126f418c5342f87a">svar</a> (int_type n, const_reference x) const =0</td></tr>
+<tr class="memitem:ac0431efd971355793d74482499127653" id="r_ac0431efd971355793d74482499127653"><td class="memItemLeft">virtual int_type&#160;</td><td class="memItemRight"><a class="el" href="#ac0431efd971355793d74482499127653">eval</a> (int_type n, const_reference x, reference p) const =0</td></tr>
+<tr class="memitem:ad22b98ce03ad14aa5da8a0c05e8eef39" id="r_ad22b98ce03ad14aa5da8a0c05e8eef39"><td class="memItemLeft">virtual int_type&#160;</td><td class="memItemRight"><a class="el" href="#ad22b98ce03ad14aa5da8a0c05e8eef39">eval</a> (int_type n, const_reference x, reference p, reference dp) const =0</td></tr>
+<tr class="memitem:a7757523b88287c415691b248d7ec5b90" id="r_a7757523b88287c415691b248d7ec5b90"><td class="memItemLeft">virtual int_type&#160;</td><td class="memItemRight"><a class="el" href="#a7757523b88287c415691b248d7ec5b90">sequence</a> (int_type n, const_reference x, pointer pvec) const =0</td></tr>
+<tr class="memitem:a709b133666812774ac05d98ae3ded5e5" id="r_a709b133666812774ac05d98ae3ded5e5"><td class="memItemLeft">virtual real_type&#160;</td><td class="memItemRight"><a class="el" href="#a709b133666812774ac05d98ae3ded5e5">weight</a> (const_reference x) const =0</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename INT, typename REAL&gt;<br />
+class opoly::poly&lt; INT, REAL &gt;</div><p>Base class defining an orthogonal polynomial</p>
+<ul>
+<li>INT is a integer type, can be also unsigned</li>
+<li>REAL is a floating point type, can be float or a high precision number class </li>
+</ul>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="ac0431efd971355793d74482499127653" name="ac0431efd971355793d74482499127653"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0431efd971355793d74482499127653">&#9670;&#160;</a></span>eval() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename INT, typename REAL&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int_type <a class="el" href="classopoly_1_1poly.html">opoly::poly</a>&lt; INT, REAL &gt;::eval </td>
+          <td>(</td>
+          <td class="paramtype">int_type</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const_reference</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">reference</td>          <td class="paramname"><span class="paramname"><em>p</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Evaluate the polynomial and the sign variation of the corresponding sturm sequence.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>the degree op the polynomial </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>the value at which the polynomial is evaluated </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">p</td><td>the value \( p(x) \) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the number of sign variations </dd></dl>
+
+<p>Implemented in <a class="el" href="classopoly_1_1_chebyshev.html#ac962db8db4e1bd685151b3d1480a4b17">opoly::Chebyshev&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_hermite.html#ac599ae9f40bb20c4acc82e550d47305d">opoly::Hermite&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_jacobi.html#a58b531b484ee8871b1982ca2858d6f1e">opoly::Jacobi&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_laguerre.html#a860082a109927bfe433e2ddfcef747a6">opoly::Laguerre&lt; INT, REAL &gt;</a>, and <a class="el" href="classopoly_1_1_legendre.html#ad06bde5ed7e15199014d610b0fc041ea">opoly::Legendre&lt; INT, REAL &gt;</a>.</p>
+
+</div>
+</div>
+<a id="ad22b98ce03ad14aa5da8a0c05e8eef39" name="ad22b98ce03ad14aa5da8a0c05e8eef39"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad22b98ce03ad14aa5da8a0c05e8eef39">&#9670;&#160;</a></span>eval() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename INT, typename REAL&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int_type <a class="el" href="classopoly_1_1poly.html">opoly::poly</a>&lt; INT, REAL &gt;::eval </td>
+          <td>(</td>
+          <td class="paramtype">int_type</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const_reference</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">reference</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">reference</td>          <td class="paramname"><span class="paramname"><em>dp</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Evaluate the polynomial and its derivative. Moreover return the sign variation of the corresponding sturm sequence.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>the degree op the polynomial </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>the value at which the polynomial is evaluated </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">p</td><td>the value \( p(x) \) </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">dp</td><td>the value \( p&#39;(x) \) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the number of sign variations </dd></dl>
+
+<p>Implemented in <a class="el" href="classopoly_1_1_chebyshev.html#a98691cb505a35a4b4ee6b1f6c22e3f3c">opoly::Chebyshev&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_hermite.html#aa604b8c4eb994c68677a5992c8965ded">opoly::Hermite&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_jacobi.html#a6f7daeacf268ed19e8e37762528f699b">opoly::Jacobi&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_laguerre.html#ad45e0ab63d5d78486b19df473b9dfee3">opoly::Laguerre&lt; INT, REAL &gt;</a>, and <a class="el" href="classopoly_1_1_legendre.html#a2687004f7c33dad557cf97ed440468b2">opoly::Legendre&lt; INT, REAL &gt;</a>.</p>
+
+</div>
+</div>
+<a id="a381b645e8af58ec1ba1c8e002547b5e0" name="a381b645e8af58ec1ba1c8e002547b5e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a381b645e8af58ec1ba1c8e002547b5e0">&#9670;&#160;</a></span>operator()()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename INT, typename REAL&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual real_type <a class="el" href="classopoly_1_1poly.html">opoly::poly</a>&lt; INT, REAL &gt;::operator() </td>
+          <td>(</td>
+          <td class="paramtype">int_type</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const_reference</td>          <td class="paramname"><span class="paramname"><em>x</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Evaluate the polynomial</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>the degree op the polynomial </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>the value at which the polynomial is evaluated </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the value \( p(x) \) </dd></dl>
+
+<p>Implemented in <a class="el" href="classopoly_1_1_chebyshev.html#a3797b4e1db70eec5e5bd32eb0d76ae2f">opoly::Chebyshev&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_hermite.html#a5aade15454af2f05627a2ede98c665ad">opoly::Hermite&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_jacobi.html#a362c0c76c66ac592ff1cfae9bf3dcfbe">opoly::Jacobi&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_laguerre.html#a54f87449aed79204a4316fa5ea92a42d">opoly::Laguerre&lt; INT, REAL &gt;</a>, and <a class="el" href="classopoly_1_1_legendre.html#a0a6ea085b661276fcd2eec031d673496">opoly::Legendre&lt; INT, REAL &gt;</a>.</p>
+
+</div>
+</div>
+<a id="a7757523b88287c415691b248d7ec5b90" name="a7757523b88287c415691b248d7ec5b90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7757523b88287c415691b248d7ec5b90">&#9670;&#160;</a></span>sequence()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename INT, typename REAL&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int_type <a class="el" href="classopoly_1_1poly.html">opoly::poly</a>&lt; INT, REAL &gt;::sequence </td>
+          <td>(</td>
+          <td class="paramtype">int_type</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const_reference</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">pointer</td>          <td class="paramname"><span class="paramname"><em>pvec</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Evaluate the Sturm sequence</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>the degree of the polynomial </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>the value at which the polynomial is evaluated </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">pvec</td><td>the sequence \( p_0(x) \), \( p_1(x) \), ..., \( p_n(x) \) of the 3 term recurrence </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the number of sign variations </dd></dl>
+
+<p>Implemented in <a class="el" href="classopoly_1_1_chebyshev.html#ad518fa8064cb3084d7c2c3bd3bfb3293">opoly::Chebyshev&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_hermite.html#a8858cf63f801fde525d1e2bd67b50722">opoly::Hermite&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_jacobi.html#a4da011808c5e5054e1e5aa5ae408adf7">opoly::Jacobi&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_laguerre.html#a456c44ddc52749b830071ab1c03222f9">opoly::Laguerre&lt; INT, REAL &gt;</a>, and <a class="el" href="classopoly_1_1_legendre.html#a0da78399e865203b26f214f1d693a49f">opoly::Legendre&lt; INT, REAL &gt;</a>.</p>
+
+</div>
+</div>
+<a id="a4804ac54787b5b0f126f418c5342f87a" name="a4804ac54787b5b0f126f418c5342f87a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4804ac54787b5b0f126f418c5342f87a">&#9670;&#160;</a></span>svar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename INT, typename REAL&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int_type <a class="el" href="classopoly_1_1poly.html">opoly::poly</a>&lt; INT, REAL &gt;::svar </td>
+          <td>(</td>
+          <td class="paramtype">int_type</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const_reference</td>          <td class="paramname"><span class="paramname"><em>x</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Evaluate the sign variation of the corresponding sturm sequence.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>the degree op the polynomial </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>the value at which the polynomial is evaluated </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the number of sign variations </dd></dl>
+
+<p>Implemented in <a class="el" href="classopoly_1_1_chebyshev.html#a064d3d51ac63d9862eaa40fc2564b4fe">opoly::Chebyshev&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_hermite.html#a21bde4447bd2596cf0d8f3f1f68b46a7">opoly::Hermite&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_jacobi.html#a4dc270788c07f496eda9fa09e7729c5a">opoly::Jacobi&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_laguerre.html#a1d4b81a3ca67d7f3ac75a3e2c24a87ed">opoly::Laguerre&lt; INT, REAL &gt;</a>, and <a class="el" href="classopoly_1_1_legendre.html#a342fe575cece6494575ad81b70a131e2">opoly::Legendre&lt; INT, REAL &gt;</a>.</p>
+
+</div>
+</div>
+<a id="a709b133666812774ac05d98ae3ded5e5" name="a709b133666812774ac05d98ae3ded5e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a709b133666812774ac05d98ae3ded5e5">&#9670;&#160;</a></span>weight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename INT, typename REAL&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual real_type <a class="el" href="classopoly_1_1poly.html">opoly::poly</a>&lt; INT, REAL &gt;::weight </td>
+          <td>(</td>
+          <td class="paramtype">const_reference</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Weight function of the orthogonal polynomial </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>the value at which the weight is evaluated </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Implemented in <a class="el" href="classopoly_1_1_chebyshev.html#a152fdea582fe1c030ed12ade7493a069">opoly::Chebyshev&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_hermite.html#a5c8675a729fc0172e77a9603f88344c3">opoly::Hermite&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_jacobi.html#ab31b1238a3e7e3f1f0e0dbc541b8484b">opoly::Jacobi&lt; INT, REAL &gt;</a>, <a class="el" href="classopoly_1_1_laguerre.html#a04bddc01045e2223fdd7ba80b122b76e">opoly::Laguerre&lt; INT, REAL &gt;</a>, and <a class="el" href="classopoly_1_1_legendre.html#af150307b2bdc9e4faa2d8937fcbdb845">opoly::Legendre&lt; INT, REAL &gt;</a>.</p>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li>toolbox/src/<a class="el" href="opoly_8hh_source.html">opoly.hh</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>
+</div>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

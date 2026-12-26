@@ -1,0 +1,14 @@
+.. meta::aadad828e4bd4e7f6185b27e53939133b6b5675e8802a21a2b1bb03207eda5f437510ee00a4594190d4b7bc6123f578bb74755906f39517981fbfa0c4513d7a2
+
+:orphan:
+
+.. title:: OPoly: OPoly Class Reference
+
+OPoly Class Reference
+=====================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: class_o_poly.html
